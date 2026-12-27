@@ -1,0 +1,13 @@
+@layer components {
+  .cc-blink {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: cc-blink 1.2s steps(1, end) infinite;
+    }
+  }
+}
+
+@keyframes cc-blink {
+  50% {
+    opacity: 0;
+  }
+}

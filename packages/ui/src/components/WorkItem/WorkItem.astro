@@ -1,0 +1,25 @@
+---
+interface Props {
+  number: string;
+  title: string;
+  href?: string;
+  linkLabel?: string;
+}
+
+const { number, title, href, linkLabel } = Astro.props;
+---
+
+<article class="cc-work-item">
+  <p class="ct-section-label">{number}</p>
+  <h3>{title}</h3>
+  <div class="cc-work-item-body">
+    <slot />
+    {
+      href && linkLabel ? (
+        <p class="cc-work-item-link">
+          <a href={href} target="_blank" rel="noopener noreferrer">{linkLabel}</a>
+        </p>
+      ) : null
+    }
+  </div>
+</article>

@@ -1,0 +1,20 @@
+@layer components {
+  .cc-sitefooter {
+    border-block-start: 1px solid var(--semantic-color-border);
+    padding-block: var(--primitive-size-8) var(--primitive-size-12);
+
+    p {
+      font-family: var(--semantic-font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .cc-sitefooter-note {
+      letter-spacing: 0.04em;
+      margin-block-start: var(--primitive-size-3);
+      text-transform: none;
+    }
+  }
+}

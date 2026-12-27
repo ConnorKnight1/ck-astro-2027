@@ -1,0 +1,23 @@
+---
+import Site from "@repo/ui/layouts/Site.astro";
+import SectionLabel from "@repo/ui/components/SectionLabel/SectionLabel.astro";
+---
+
+<Site
+  current="missing"
+  title="Page not found, Connor Knight"
+  description="That page is not on this site."
+>
+  <main class="cb-section cl-wrap cb-missing">
+    <header class="cb-section-head">
+      <SectionLabel>Missing</SectionLabel>
+      <h1 id="hero-name" tabindex="-1">Page not found</h1>
+      <p>That address is not on this site. You can go back to the home page or open the CV.</p>
+      <p>
+        <a href="/">Home</a>
+        ·
+        <a href="/cv">CV</a>
+      </p>
+    </header>
+  </main>
+</Site>

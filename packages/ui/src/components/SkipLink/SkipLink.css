@@ -1,0 +1,19 @@
+@layer components {
+  .cc-skiplink {
+    &:is(:focus, :focus-visible, :active) {
+      background-color: var(--cc-skiplink-bg, var(--semantic-color-highlight));
+      color: var(--cc-skiplink-fg, var(--semantic-color-surface));
+      font-family: var(--semantic-font-mono);
+      font-size: 0.8125rem;
+      inset-block-start: var(--primitive-size-4);
+      inset-inline-start: var(--primitive-size-4);
+      letter-spacing: 0.08em;
+      padding-block: var(--primitive-size-3);
+      padding-inline: var(--primitive-size-4);
+      position: fixed;
+      text-decoration: none;
+      text-transform: uppercase;
+      z-index: 20;
+    }
+  }
+}

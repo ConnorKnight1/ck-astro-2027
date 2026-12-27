@@ -1,0 +1,9 @@
+---
+interface Props {
+  href?: string;
+}
+
+const { href = "#content" } = Astro.props;
+---
+
+<a class="cc-skiplink cd-visually-hidden" href={href}>Skip to content</a>

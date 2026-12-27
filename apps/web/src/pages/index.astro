@@ -1,0 +1,199 @@
+---
+import Site from "@repo/ui/layouts/Site.astro";
+import Hero from "@repo/ui/components/Hero/Hero.astro";
+import WorkItem from "@repo/ui/components/WorkItem/WorkItem.astro";
+import Timeline from "@repo/ui/components/Timeline/Timeline.astro";
+import SectionLabel from "@repo/ui/components/SectionLabel/SectionLabel.astro";
+
+const skills = [
+  {
+    label: "Front end",
+    items: ["HTML", "CSS", "JavaScript", "Astro", "Svelte", "React", "Alpine", "Tailwind", "GSAP"],
+  },
+  {
+    label: "Back end",
+    items: ["Laravel", "Livewire", "Inertia", "PHP", "Node.js", "SQL"],
+  },
+  {
+    label: "CMS",
+    items: ["Storyblok", "Prismic", "Statamic", "Umbraco"],
+  },
+  {
+    label: "Around the site",
+    items: ["Algolia", "Shopify", "Netlify", "AWS", "Jenkins", "Git", "Fastly"],
+  },
+];
+
+const timeline = [
+  {
+    dates: "Jul 2025 to present",
+    title: "Web developer",
+    place: "Anything",
+    lines: [
+      "I joined a Storyblok Platinum Partner agency and now lead the day to day on one of its biggest consumer sites. I work across Astro, Laravel and Svelte in a team of four or more developers.",
+      "Alongside the build work I map and carry out CMS migrations to Storyblok, connect third-party platforms to sites that are already live, and contribute to scoping so estimates match what the team can actually deliver.",
+    ],
+  },
+  {
+    dates: "Jun 2024 to Jun 2025",
+    title: "Web developer",
+    place: "Applied Digital Marketing",
+    lines: [
+      "Promoted from junior. I led B2B builds from brief to launch on Laravel, Livewire and Statamic, and brought GSAP animation into what the agency could offer clients.",
+      "I was the main contact between clients and developers, and owned launches end to end including DNS, deploys and the ongoing performance and SEO work after go-live.",
+    ],
+  },
+  {
+    dates: "Feb 2023 to Jun 2024",
+    title: "Junior front-end developer",
+    place: "Applied Digital Marketing",
+    lines: [
+      "Built accessible B2B and B2C sites with the design team on Tailwind, Alpine and Laravel.",
+      "Two highlights: a Google data layer that gave a client a clear view of how people moved through their site, and a Shopify integration inside Statamic that synced products live so they could sell without a separate shop.",
+    ],
+  },
+  {
+    dates: "Dec 2021 to Feb 2023",
+    title: "Junior full-stack developer",
+    place: "Kairos Group",
+    lines: [
+      "My first agency role. I built a white-label Discord bot on Node, Discord.js and AWS that automated tournament admin and cut the cost of running each event.",
+      "I also worked on an app that pulled live influencer data from the major social platforms into one simple dashboard.",
+    ],
+  },
+  {
+    dates: "Jul 2021 to Sep 2021",
+    title: "UX / UI designer and developer",
+    place: "University of Salford",
+    lines: [
+      "Designed and built a 3D virtual exhibition for the 2020/21 Fashion Design graduates in A-Frame. It recreated their studios so visitors could walk through and explore each final collection from anywhere.",
+    ],
+  },
+  {
+    dates: "2018 to 2021",
+    title: "BA Digital Media, First Class Honours",
+    place: "University of Salford",
+    lines: [
+      "Graduated with a First. The course mixed design and code, and that is still how I like to work.",
+    ],
+  },
+];
+---
+
+<Site
+  title="Connor Knight, web developer in Manchester"
+  description="Web developer in Manchester. I build websites and keep them running, from the front end, back end and CMS through to launch."
+>
+  <main>
+    <Hero
+      name="Connor Knight"
+      line="I build websites and keep them running, from the front end, back end and CMS through to launch."
+    />
+
+    <section class="cb-section cl-wrap" id="work" tabindex="-1" aria-labelledby="work-heading">
+      <header class="cb-section-head">
+        <SectionLabel>Work</SectionLabel>
+        <h2 id="work-heading">What I do</h2>
+        <p class="ct-muted">Some of the work I have led or helped ship at Anything.</p>
+      </header>
+
+      <div class="cb-work">
+        <WorkItem
+          number="01"
+          title="Multi-locale production maintenance"
+          href="https://www.quorn.co.uk/"
+          linkLabel="View the Quorn site"
+        >
+          <p>
+            Quorn is a high-traffic consumer site that runs across several markets, and I am the main developer on it day to day. I scope new features, estimate them, talk them through with the client services team and take them through QA to release.
+          </p>
+          <p>
+            Since July 2025 that has meant more than a hundred production releases. Some are the visible stuff like seasonal campaigns and competitions. The rest is what keeps a big site healthy: accessibility and SEO audits, performance and layout shift fixes, caching, email deliverability and server maintenance. It runs on Laravel and Svelte and I keep it moving without needing a rewrite.
+          </p>
+        </WorkItem>
+
+        <WorkItem
+          number="02"
+          title="Search and discovery"
+          href="https://www.screenuk.org/"
+          linkLabel="View the ScreenUK site"
+        >
+          <p>
+            Before ScreenUK had its own search, people found the site through Google. The same person could show up as a director, a writer and a cast member on separate pages, which split the ranking and left each result thinner than it should be. I consolidated those into one profile. The old addresses redirect to that page, and each person now has a single title and description covering the work they did. Organic results improved as soon as it went live.
+          </p>
+          <p>
+            When the site needed search of its own I fully implemented Algolia. The search interface is React, integrated into the Astro site, and CMS content stays in sync through signed webhooks. Click and conversion tracking waits until a visitor has given consent, and tests cover the setup so it does not quietly break.
+          </p>
+          <p>
+            I have built search and filtering on MAD//Fest, Amtico and Chinatown London as well. Visitors can narrow results using the taxonomies and content editors already manage in the CMS.
+          </p>
+        </WorkItem>
+
+        <WorkItem
+          number="03"
+          title="Accessible product front end"
+          href="https://www.amtico.com/"
+          linkLabel="View the Amtico site"
+        >
+          <p>
+            Amtico sells flooring across several markets from one Astro site. Part of that work is the product experience, keeping product pages fast, usable by keyboard and screen reader, and consistent in every locale.
+          </p>
+          <p>
+            I join client calls whenever I am needed to work through requirements, diagnose issues and help shape the right solution to the business problem behind them. I like to put a working preview in front of the client early so the conversation is about something real rather than a spec.
+          </p>
+          <p>
+            I also look after the layers people do not see, like form security, consent-aware analytics and test coverage. Everything I build gets a proper QA pass before it joins a team release.
+          </p>
+        </WorkItem>
+      </div>
+    </section>
+
+    <section class="cb-section cl-wrap" id="skills" tabindex="-1" aria-labelledby="skills-heading">
+      <header class="cb-section-head">
+        <SectionLabel>Skills</SectionLabel>
+        <h2 id="skills-heading">What I work with</h2>
+        <p class="ct-muted">What I use day to day on production sites.</p>
+      </header>
+      <div class="cb-skills">
+        {
+          skills.map((group) => (
+            <div>
+              <h3 class="ct-section-label cb-skills-label">{group.label}</h3>
+              <ul class="cb-skills-items">
+                {group.items.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="cb-section cl-wrap" id="path" tabindex="-1" aria-labelledby="path-heading">
+      <header class="cb-section-head">
+        <SectionLabel>Path</SectionLabel>
+        <h2 id="path-heading">How I got here</h2>
+      </header>
+      <Timeline items={timeline} />
+    </section>
+
+    <section class="cb-section cl-wrap" id="contact" tabindex="-1" aria-labelledby="contact-heading">
+      <header class="cb-section-head">
+        <SectionLabel>Contact</SectionLabel>
+        <h2 id="contact-heading">Say hello</h2>
+      </header>
+      <ul class="cb-contact-list">
+        <li>
+          <a href="mailto:connorknight1000@gmail.com">connorknight1000@gmail.com</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/connor-knight-1000/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+        <li>
+          <a href="/cv">CV</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+</Site>

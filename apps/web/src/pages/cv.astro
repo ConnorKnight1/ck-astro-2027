@@ -1,0 +1,84 @@
+---
+import Site from "@repo/ui/layouts/Site.astro";
+import SectionLabel from "@repo/ui/components/SectionLabel/SectionLabel.astro";
+---
+
+<Site
+  current="cv"
+  title="Connor Knight, CV"
+  description="CV for Connor Knight, web developer in Manchester. Astro and Laravel."
+>
+  <main class="cb-section cl-wrap cb-cv" id="content">
+    <header class="cb-section-head">
+      <SectionLabel>CV</SectionLabel>
+      <h1 id="hero-name" tabindex="-1">Connor Knight</h1>
+      <p>Web developer · Manchester</p>
+      <p class="ct-muted">
+        <a href="mailto:connorknight1000@gmail.com">connorknight1000@gmail.com</a>
+        ·
+        <a href="https://www.linkedin.com/in/connor-knight-1000/" target="_blank" rel="noopener noreferrer">linkedin.com/in/connor-knight-1000</a>
+      </p>
+      <p>
+        Web developer in Manchester. I build websites and keep them running, from the front end, back end and CMS through to launch.
+      </p>
+      <p class="cb-cv-print ct-muted">Print this page or save it as a PDF from the browser.</p>
+    </header>
+
+    <section aria-labelledby="cv-exp">
+      <h2 id="cv-exp">Experience</h2>
+
+      <h3>Web developer · Anything</h3>
+      <p class="ct-muted">July 2025 to present. Manchester</p>
+      <ul>
+        <li>Main developer on a high-traffic multi-locale consumer site, covering scoping, estimates, client meetings, QA, release and server maintenance. More than a hundred production releases since July 2025.</li>
+        <li>Consolidated ScreenUK director, writer and cast pages into one profile before the site had its own search. Old URLs redirect to that page, and organic results improved.</li>
+        <li>Fully implemented Algolia on ScreenUK, with a React search interface integrated into Astro, signed webhook sync, consent-aware tracking and tests.</li>
+        <li>Built Algolia search and filtering on other live sites, using the taxonomies and content editors already manage in the CMS.</li>
+        <li>Mapped and carried out mid-to-large CMS migrations to Storyblok, and integrated third-party platforms into live sites.</li>
+        <li>Delivered for mid-to-large clients in a team of four or more developers across Astro, Laravel and Svelte.</li>
+      </ul>
+
+      <h3>Web developer · Applied Digital Marketing</h3>
+      <p class="ct-muted">June 2024 to June 2025</p>
+      <ul>
+        <li>Promoted from junior. Led B2B builds from brief to launch on Laravel, Livewire and Statamic, and added GSAP animation to the agency's offer.</li>
+        <li>Main contact between clients and developers. Owned launches including DNS and deploys, plus ongoing performance and SEO work.</li>
+      </ul>
+
+      <h3>Junior front-end developer · Applied Digital Marketing</h3>
+      <p class="ct-muted">February 2023 to June 2024</p>
+      <ul>
+        <li>B2B and B2C sites with the same stack. Accessibility from the start.</li>
+        <li>Google data layers on a B2C site. Shopify inside Statamic so products could come through live.</li>
+      </ul>
+
+      <h3>Junior full-stack developer · Kairos Group</h3>
+      <p class="ct-muted">December 2021 to February 2023</p>
+      <ul>
+        <li>Built a white-label Discord bot (Node.js, Discord.js, AWS) that automated tournament admin and cut running costs.</li>
+        <li>Work on an app that collected influencer analytics via a live API and showed it in a simple interface.</li>
+      </ul>
+
+      <h3>UX / UI designer &amp; developer · University of Salford</h3>
+      <p class="ct-muted">July 2021 to September 2021</p>
+      <ul>
+        <li>3D interactive graduate-show space (HTML, CSS, JavaScript, A-Frame).</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="cv-edu">
+      <h2 id="cv-edu">Education</h2>
+      <h3>BA Digital Media, First Class Honours</h3>
+      <p class="ct-muted">University of Salford. 2018 to 2021</p>
+    </section>
+
+    <section aria-labelledby="cv-skills">
+      <h2 id="cv-skills">Skills</h2>
+      <p>
+        HTML, CSS and JavaScript. Astro, Svelte, React, Alpine, Tailwind, GSAP. Laravel, Livewire, Inertia, PHP, Node.js. Storyblok, Prismic, Statamic. Algolia, Shopify, Netlify, AWS, Jenkins, Git. Accessibility. Performance.
+      </p>
+    </section>
+
+    <p class="cb-cv-back"><a href="/">Back to the site</a></p>
+  </main>
+</Site>

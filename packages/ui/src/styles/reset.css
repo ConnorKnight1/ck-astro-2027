@@ -1,0 +1,27 @@
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    hanging-punctuation: first last;
+    interpolate-size: allow-keywords;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--semantic-color-highlight);
+    outline-offset: 3px;
+  }
+}

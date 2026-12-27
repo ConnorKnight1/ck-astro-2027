@@ -1,0 +1,26 @@
+---
+import type { TimelineItem } from "./types";
+
+interface Props {
+  items: TimelineItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<ol class="cc-timeline">
+  {
+    items.map((item) => (
+      <li class="cc-timeline-item">
+        <p class="cc-timeline-dates ct-section-label">{item.dates}</p>
+        <div>
+          <h3>{item.title}</h3>
+          <p class="cc-timeline-place">{item.place}</p>
+          {item.lines.map((line) => (
+            <p class="cc-timeline-line">{line}</p>
+          ))}
+        </div>
+      </li>
+    ))
+  }
+</ol>

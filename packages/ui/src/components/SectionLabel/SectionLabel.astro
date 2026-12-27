@@ -1,0 +1,13 @@
+---
+import Blinker from "@repo/ui/components/Blinker/Blinker.astro";
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<p class:list={["ct-section-label", className]}>
+  <slot /><Blinker />
+</p>

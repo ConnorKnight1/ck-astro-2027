@@ -1,0 +1,79 @@
+@layer base {
+  html {
+    background-color: var(--body-bg);
+    color-scheme: dark;
+    scroll-padding-block-start: var(--cc-navigation-size-b, 4.5rem);
+
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    background-color: var(--body-bg);
+    background-image:
+      radial-gradient(
+        ellipse 72rem 38rem at 16% -12%,
+        color-mix(in oklab, var(--semantic-color-highlight) 11%, transparent),
+        transparent 64%
+      ),
+      radial-gradient(
+        ellipse 46rem 28rem at 92% 4%,
+        color-mix(in oklab, var(--semantic-color-content) 6%, transparent),
+        transparent 60%
+      );
+    color: var(--body-fg);
+    font-family: var(--semantic-font-sans);
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.55;
+    min-block-size: 100dvb;
+
+    @media (forced-colors: active) {
+      background-image: none;
+    }
+  }
+
+  :is(h1, h2, h3) {
+    font-family: var(--heading-ff);
+    font-weight: 700;
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2.75rem, 8vw, 6.5rem);
+    letter-spacing: -0.03em;
+    margin-block: 0 0.35em;
+  }
+
+  h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    letter-spacing: -0.02em;
+    margin-block: 0 0.6em;
+  }
+
+  h3 {
+    font-size: 1.125rem;
+    margin-block: 0 0.4em;
+  }
+
+  p {
+    margin-block: 0 1em;
+    max-inline-size: 42rem;
+    text-wrap: pretty;
+  }
+
+  a {
+    color: var(--cc-link-fg, var(--link-fg));
+  }
+
+  :is(a:hover, a:focus-visible) {
+    color: var(--semantic-color-highlight);
+  }
+
+  ::selection {
+    background-color: var(--semantic-color-highlight);
+    color: var(--semantic-color-surface);
+  }
+}

@@ -1,0 +1,42 @@
+---
+import Blinker from "@repo/ui/components/Blinker/Blinker.astro";
+
+interface Props {
+  current?: "home" | "cv" | "missing";
+}
+
+const { current = "home" } = Astro.props;
+---
+
+<site-navigation class="cc-navigation-host">
+  <header class="cc-navigation">
+    <div class="cc-navigation-bar cl-wrap">
+      <a class="cc-navigation-mark" href="/">CK<Blinker /></a>
+      <nav aria-label="Primary">
+        <ul class="cc-navigation-list">
+          {
+            current === "home" ? (
+              <>
+                <li><a href="#work">[ Work ]</a></li>
+                <li><a href="#skills">[ Skills ]</a></li>
+                <li><a href="#path">[ Path ]</a></li>
+                <li><a href="#contact">[ Contact ]</a></li>
+              </>
+            ) : (
+              <>
+                <li><a href="/">[ Home ]</a></li>
+                <li>
+                  <a href="/cv" aria-current={current === "cv" ? "page" : undefined}>[ CV ]</a>
+                </li>
+              </>
+            )
+          }
+        </ul>
+      </nav>
+    </div>
+  </header>
+</site-navigation>
+
+<script>
+  import "./scrollspy.ts";
+</script>

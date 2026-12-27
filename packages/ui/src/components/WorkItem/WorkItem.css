@@ -1,0 +1,32 @@
+@layer components {
+  .cc-work-item {
+    border-block-start: 1px solid var(--semantic-color-border);
+    padding-block: var(--primitive-size-8);
+  }
+
+  .cc-work-item-body {
+    color: var(--cc-work-item-fg, var(--semantic-color-content-muted));
+
+    a {
+      color: var(--semantic-color-content);
+    }
+  }
+
+  .cc-work-item-link {
+    font-family: var(--semantic-font-mono);
+    font-size: 0.8125rem;
+    letter-spacing: 0.04em;
+    margin-block: 0.25em 0;
+
+    a {
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        color: var(--semantic-color-highlight);
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
+    }
+  }
+}

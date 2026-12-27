@@ -1,0 +1,51 @@
+@layer foundations {
+  :root {
+    --primitive-color-void: #070708;
+    --primitive-color-paper: #e6e8e2;
+    --primitive-color-mist: #8b9288;
+    --primitive-color-lime: #c8f04d;
+    --primitive-color-line: color-mix(in oklab, var(--primitive-color-paper) 14%, transparent);
+
+    --primitive-font-sans: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+    --primitive-font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+    --primitive-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+    --primitive-size-unit: 0.25rem;
+    --primitive-size-2: calc(var(--primitive-size-unit) * 2);
+    --primitive-size-3: calc(var(--primitive-size-unit) * 3);
+    --primitive-size-4: calc(var(--primitive-size-unit) * 4);
+    --primitive-size-6: calc(var(--primitive-size-unit) * 6);
+    --primitive-size-8: calc(var(--primitive-size-unit) * 8);
+    --primitive-size-12: calc(var(--primitive-size-unit) * 12);
+    --primitive-size-16: calc(var(--primitive-size-unit) * 16);
+    --primitive-size-24: calc(var(--primitive-size-unit) * 24);
+
+    --semantic-color-surface: var(--primitive-color-void);
+    --semantic-color-content: var(--primitive-color-paper);
+    --semantic-color-content-muted: var(--primitive-color-mist);
+    --semantic-color-highlight: var(--primitive-color-lime);
+    --semantic-color-border: var(--primitive-color-line);
+
+    --semantic-font-sans: var(--primitive-font-sans);
+    --semantic-font-display: var(--primitive-font-display);
+    --semantic-font-mono: var(--primitive-font-mono);
+
+    --body-fg: var(--semantic-color-content);
+    --body-bg: var(--semantic-color-surface);
+    --link-fg: var(--semantic-color-content);
+    --heading-ff: var(--semantic-font-display);
+    --cc-navigation-size-b: 3.5rem;
+  }
+
+  @media (width < 28rem) {
+    :root {
+      --cc-navigation-size-b: 5.5rem;
+    }
+  }
+
+  @media (width < 24.375rem) {
+    :root {
+      --cc-navigation-size-b: 7.5rem;
+    }
+  }
+}

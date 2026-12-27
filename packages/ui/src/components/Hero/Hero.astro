@@ -1,0 +1,26 @@
+---
+import Blinker from "@repo/ui/components/Blinker/Blinker.astro";
+
+interface Props {
+  name: string;
+  line: string;
+}
+
+const { name, line } = Astro.props;
+---
+
+<site-hero class="cc-hero-host">
+  <div class="cc-hero-atmosphere" aria-hidden="true">
+    <div class="cc-hero-glow"></div>
+    <canvas class="cc-hero-smoke"></canvas>
+  </div>
+  <section class="cc-hero cl-wrap" aria-labelledby="hero-name">
+    <p class="ct-section-label">Manchester · Web developer</p>
+    <h1 id="hero-name" tabindex="-1">{name}<Blinker /></h1>
+    <p class="cc-hero-line">{line}</p>
+  </section>
+</site-hero>
+
+<script>
+  import "./hero.ts";
+</script>

@@ -1,0 +1,15 @@
+{
+  "name": "connor-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter web run dev",
+    "build": "pnpm --filter web... run build",
+    "preview": "pnpm --filter web run preview",
+    "check:astro": "pnpm --filter web run check:astro"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

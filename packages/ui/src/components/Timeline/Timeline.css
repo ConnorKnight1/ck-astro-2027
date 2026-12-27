@@ -1,0 +1,57 @@
+@layer components {
+  .cc-timeline {
+    display: grid;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cc-timeline-item {
+    border-inline-start: 1px solid var(--semantic-color-border);
+    display: grid;
+    gap: var(--primitive-size-3);
+    padding-inline-start: var(--primitive-size-6);
+    position: relative;
+
+    @media (min-width: 48rem) {
+      grid-template-columns: 14rem minmax(0, 1fr);
+    }
+  }
+
+  .cc-timeline-item:not(:last-child) {
+    padding-block-end: var(--primitive-size-8);
+  }
+
+  .cc-timeline-item::before {
+    background: var(--semantic-color-highlight);
+    block-size: 0.5rem;
+    border-radius: 50%;
+    content: "";
+    inline-size: 0.5rem;
+    inset-block-start: 0.55rem;
+    inset-inline-start: -0.28rem;
+    position: absolute;
+  }
+
+  .cc-timeline-dates {
+    color: var(--semantic-color-highlight);
+    margin: 0;
+    padding-block-start: 0.35rem;
+  }
+
+  .cc-timeline-place {
+    color: var(--semantic-color-content);
+    font-family: var(--semantic-font-mono);
+    font-size: 0.8125rem;
+    margin-block: 0 0.5em;
+  }
+
+  .cc-timeline-line {
+    color: var(--semantic-color-content-muted);
+    margin: 0;
+  }
+
+  .cc-timeline-line + .cc-timeline-line {
+    margin-block-start: 0.75em;
+  }
+}

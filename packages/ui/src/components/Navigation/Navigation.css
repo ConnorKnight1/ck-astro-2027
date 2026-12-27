@@ -1,0 +1,76 @@
+@layer components {
+  .cc-navigation-host {
+    display: block;
+    inset-block-start: 0;
+    position: sticky;
+    z-index: 10;
+
+    @media print {
+      position: static;
+    }
+  }
+
+  .cc-navigation {
+    background-color: var(--cc-navigation-bg, var(--body-bg));
+    border-block-end: 1px solid var(--semantic-color-border);
+    container-type: inline-size;
+
+    @supports (backdrop-filter: blur(1px)) {
+      backdrop-filter: blur(18px);
+      background-color: color-mix(in oklab, var(--body-bg) 78%, transparent);
+    }
+
+    @media (forced-colors: active) {
+      backdrop-filter: none;
+      background-color: Canvas;
+    }
+  }
+
+  .cc-navigation-bar {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--primitive-size-4);
+    justify-content: space-between;
+    padding-block: var(--primitive-size-4);
+  }
+
+  .cc-navigation-mark {
+    color: var(--semantic-color-highlight);
+    font-family: var(--semantic-font-mono);
+    font-size: 0.8125rem;
+    letter-spacing: 0.16em;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .cc-navigation-list {
+    display: flex;
+    flex-wrap: wrap;
+    font-family: var(--semantic-font-mono);
+    font-size: 0.75rem;
+    gap: var(--primitive-size-3) var(--primitive-size-6);
+    letter-spacing: 0.08em;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    scroll-target-group: auto;
+    text-transform: uppercase;
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible,
+    a:is(:target-current, .is-current),
+    a[aria-current="page"] {
+      color: var(--semantic-color-highlight);
+    }
+
+    @container (inline-size < 28rem) {
+      gap: var(--primitive-size-3) var(--primitive-size-3);
+    }
+  }
+}
