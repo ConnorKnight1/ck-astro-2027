@@ -1,0 +1,28 @@
+/* Metric-matched local fallbacks. Unlayered so they sit with the other @font-face rules. */
+@font-face {
+  font-family: "Source Sans 3 Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Helvetica");
+  size-adjust: 89.31%;
+  ascent-override: 114.66%;
+  descent-override: 44.79%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Syne Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Neue Bold");
+  font-weight: 700;
+  size-adjust: 118.74%;
+  ascent-override: 77.9%;
+  descent-override: 23.16%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono Fallback";
+  src: local("Menlo"), local("Consolas"), local("Courier New");
+  size-adjust: 99.66%;
+  ascent-override: 102.85%;
+  descent-override: 27.59%;
+  line-gap-override: 0%;
+}

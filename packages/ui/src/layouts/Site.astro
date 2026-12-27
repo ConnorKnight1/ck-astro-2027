@@ -1,13 +1,18 @@
 ---
 import "@fontsource-variable/source-sans-3";
-import "@fontsource/syne/700.css";
-import "@fontsource/ibm-plex-mono/400.css";
-import "@fontsource/ibm-plex-mono/500.css";
+import "@fontsource/syne/latin-700.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
 import "@repo/ui/styles/layers.css";
+import "@repo/ui/styles/fonts.css";
 import "@repo/ui/styles/global.css";
 import SkipLink from "@repo/ui/components/SkipLink/SkipLink.astro";
 import Navigation from "@repo/ui/components/Navigation/Navigation.astro";
 import SiteFooter from "@repo/ui/components/SiteFooter/SiteFooter.astro";
+import sourceSans from "@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url";
+import syne from "@fontsource/syne/files/syne-latin-700-normal.woff2?url";
+import plex400 from "@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2?url";
+import plex500 from "@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2?url";
 
 interface Props {
   title: string;
@@ -25,6 +30,10 @@ const shareImage = new URL("/og.png", Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href={sourceSans} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={syne} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={plex400} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={plex500} as="font" type="font/woff2" crossorigin />
     <meta name="theme-color" content="#070708" />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />

@@ -1,7 +1,5 @@
 @layer components {
   .cc-hero-host {
-    contain-intrinsic-size: auto 28rem;
-    content-visibility: auto;
     display: block;
     isolation: isolate;
     overflow: clip;

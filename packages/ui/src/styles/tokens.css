@@ -6,9 +6,9 @@
     --primitive-color-lime: #c8f04d;
     --primitive-color-line: color-mix(in oklab, var(--primitive-color-paper) 14%, transparent);
 
-    --primitive-font-sans: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
-    --primitive-font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
-    --primitive-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+    --primitive-font-sans: "Source Sans 3 Variable", "Source Sans 3 Fallback", ui-sans-serif, sans-serif;
+    --primitive-font-display: "Syne", "Syne Fallback", ui-sans-serif, sans-serif;
+    --primitive-font-mono: "IBM Plex Mono", "IBM Plex Mono Fallback", ui-monospace, monospace;
 
     --primitive-size-unit: 0.25rem;
     --primitive-size-2: calc(var(--primitive-size-unit) * 2);

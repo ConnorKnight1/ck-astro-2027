@@ -66,28 +66,16 @@ class SiteHero extends HTMLElement {
       { signal },
     );
 
-    if ("contentVisibility" in document.documentElement.style) {
-      this.addEventListener(
-        "contentvisibilityautostatechange",
-        (event) => {
-          this.#visible = !(event as Event & { skipped?: boolean }).skipped;
-          if (!this.#visible) this.#stop();
-          else if (!document.hidden && fieldPeak(this.#field) > QUIET) this.#start();
-        },
-        { signal },
-      );
-    } else {
-      const observer = new IntersectionObserver(
-        ([entry]) => {
-          this.#visible = Boolean(entry?.isIntersecting);
-          if (!this.#visible) this.#stop();
-          else if (!document.hidden && fieldPeak(this.#field) > QUIET) this.#start();
-        },
-        { rootMargin: "200px" },
-      );
-      observer.observe(this);
-      signal.addEventListener("abort", () => observer.disconnect());
-    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        this.#visible = Boolean(entry?.isIntersecting);
+        if (!this.#visible) this.#stop();
+        else if (!document.hidden && fieldPeak(this.#field) > QUIET) this.#start();
+      },
+      { rootMargin: "200px" },
+    );
+    observer.observe(this);
+    signal.addEventListener("abort", () => observer.disconnect());
 
     motion.addEventListener(
       "change",
